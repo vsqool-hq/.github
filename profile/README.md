@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://vsqool.pl/img/logo.svg" alt="vsqool" width="220" />
+<img src="https://vsqool.pl/wp-content/uploads/2016/06/logo-e1492290854269.png.webp" alt="vsqool" width="220" />
 
 ### Dane, które pracują za ciebie.
 
