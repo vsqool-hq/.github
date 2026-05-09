@@ -33,7 +33,7 @@ vsqool to specjalistyczna firma IT, która automatyzuje to, co dziś zżera godz
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat&logo=microsoft&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=microsoftpowerautomate&logoColor=white)
 ![VBA](https://img.shields.io/badge/VBA-A2C8E0?style=flat&logo=microsoft&logoColor=black)
 
 ## W liczbach
